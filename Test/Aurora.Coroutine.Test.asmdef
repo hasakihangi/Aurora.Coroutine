@@ -1,0 +1,16 @@
+{
+    "name": "Aurora.Coroutine.Test",
+    "rootNamespace": "",
+    "references": [
+        "GUID:144a556e76a23604f825d4b8c6fea698"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
